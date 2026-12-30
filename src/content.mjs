@@ -1,0 +1,79 @@
+// All editable copy. Voice: "wir". No invented names, titles or figures.
+export const ROLES = [
+  { id: 'mieter', t: 'Mieter', cases: [['kuendigung', 'Kündigung vom Vermieter', 'Wann kam sie an?'], ['erhoehung', 'Mieterhöhung', 'Wann kam sie an?'], ['abrechnung', 'Betriebskostenabrechnung', 'Wann kam sie an?'], ['modernisierung', 'Ankündigung einer Modernisierung', 'Wann kam sie an?']] },
+  { id: 'vermieter', t: 'Vermieter', cases: [['mkuendigung', 'Der Mieter hat gekündigt', 'Wann kam die Kündigung an?'], ['vkuendigung', 'Kündigung an den Mieter', 'Wann kommt die Kündigung an?'], ['verhoehung', 'Mieterhöhung verschickt', 'Wann kam sie beim Mieter an?'], ['schuldig', 'Betriebskosten abrechnen', 'Wann endet der Zeitraum?'], ['rueckgabe', 'Schäden nach dem Auszug', 'Wann kam die Wohnung zurück?']] },
+  { id: 'eigentuemer', t: 'Eigentümer', cases: [['beschluss', 'Beschluss der Versammlung', 'Wann war die Versammlung?'], ['einladung', 'Einladung zur Versammlung', 'Wann ist die Versammlung?']] }
+];
+export const SIDES = [
+  { id: 'mieter', t: 'Mieter', p: 'Sie haben Post bekommen und wissen nicht, ob das so stimmt.', img: 'mieter', alt: 'Zwei Personen lesen am Küchentisch gemeinsam einen Brief', list: [['Kündigung und Eigenbedarf', 'Wir prüfen Form, Gründe und Frist und ob ein Widerspruch wegen Härte infrage kommt.'], ['Mieterhöhung', 'Stimmen Vergleichsmiete und Kappungsgrenze? Erst danach sollten Sie zustimmen.'], ['Mängel und Minderung', 'Schimmel, kalte Heizung, Baulärm: richtig anzeigen und nur so viel mindern, wie sich begründen lässt.'], ['Betriebskosten und Kaution', 'Wir sehen Belege ein und fordern zurück, was Ihnen zusteht.']] },
+  { id: 'vermieter', t: 'Vermieter', p: 'Sie wollen Ihr Recht durchsetzen, ohne an einem Formfehler zu scheitern.', img: 'vermieter', alt: 'Zwei Personen gehen mit einem Protokoll durch eine leere Wohnung', list: [['Kündigung und Räumung', 'Wir formulieren die Kündigung, begründen sie und führen, wenn nötig, die Räumungsklage.'], ['Mieterhöhung', 'Begründung, Zeitpunkt und Grenze müssen passen, sonst beginnt die Frist von vorn.'], ['Zahlungsrückstand', 'Von der ersten Mahnung bis zum Zahlungstitel, mit klarer Reihenfolge.'], ['Verträge und Gewerbemiete', 'Wohnraum, Laden, Praxis oder Büro: Klauseln, die auch in fünf Jahren noch halten.']] },
+  { id: 'eigentuemer', t: 'Eigentümer', p: 'Sie leben oder investieren in einer Gemeinschaft und wollen nicht jeden Beschluss hinnehmen.', img: 'eigentuemer', alt: 'Mehrere Wohnungseigentümer sitzen in einem Gemeinschaftsraum bei einer Versammlung', list: [['Beschlüsse anfechten', 'Wir sagen Ihnen schnell, ob sich die Klage lohnt. Dafür bleibt nur ein Monat.'], ['Jahresabrechnung und Sonderumlage', 'Wir prüfen Verteilerschlüssel, Rücklage und die Beschlüsse dazu.'], ['Bauliche Veränderungen', 'Balkon, Wallbox, Dach: wer zustimmen muss und wer bezahlt.'], ['Gemeinschaft und Verwaltung', 'Wir beraten auch Gemeinschaften, Beiräte und Verwaltungen, bevor abgestimmt wird.']] }
+];
+export const LIFE = [
+  ['Einzug', 'Kaution', 'Höchstens drei Monatsmieten ohne Betriebskosten. Sie dürfen in drei Raten zahlen.', 'Getrennt vom eigenen Vermögen anlegen. Die Zinsen stehen dem Mieter zu.', '§ 551 BGB'],
+  ['Mangel', 'Etwas geht kaputt', 'Sofort melden. Wer schweigt, verliert womöglich die Minderung und haftet für Folgeschäden.', 'Nach der Meldung zügig handeln. Die Miete kann schon kraft Gesetzes gemindert sein.', '§§ 536, 536c BGB'],
+  ['Erhöhung', 'Die Miete soll steigen', 'Zeit bis zum Ende des übernächsten Monats. Nichts vorschnell unterschreiben.', 'Frühestens ein Jahr nach der letzten Erhöhung. In drei Jahren höchstens 20 Prozent, in bestimmten Gemeinden 15.', '§§ 558, 558b BGB'],
+  ['Abrechnung', 'Betriebskosten', 'Zwölf Monate für Einwendungen, ab Erhalt der Abrechnung.', 'Zwölf Monate zum Abrechnen, ab Ende des Zeitraums.', '§ 556 BGB'],
+  ['Kündigung', 'Das Mietverhältnis endet', 'Drei Monate, auch nach zwanzig Jahren in der Wohnung.', 'Drei, sechs oder neun Monate, je nach Mietdauer, und nur mit berechtigtem Interesse.', '§§ 573, 573c BGB'],
+  ['Rückgabe', 'Schlüssel zurück', 'Eigene Ansprüche, etwa für Einbauten, verjähren sechs Monate nach dem Mietende.', 'Schäden verjähren sechs Monate nach der Rückgabe. Fotos und Protokoll am selben Tag machen.', '§ 548 BGB']
+];
+export const TEAM = [
+  ['Wohnraummiete', 'home', 'Für Mieter und Vermieter. Wir fragen zuerst nach dem Vertrag und dem Datum des letzten Schreibens.'],
+  ['Wohnungseigentum', 'house', 'Für Eigentümer, Beiräte und Gemeinschaften. Wir fragen zuerst nach dem Tag der Versammlung.'],
+  ['Gewerbemiete', 'shop', 'Für Läden, Praxen und Büros. Wir fragen zuerst nach Laufzeit, Verlängerung und Nachträgen.']
+];
+export const STEPS = [
+  ['Sie schreiben oder rufen an', 'Ein paar Sätze und das Datum des Schreibens genügen.'],
+  ['Wir ordnen zu', 'Wir prüfen, ob wir die Gegenseite schon vertreten, und geben Ihre Anfrage an den passenden Bereich.'],
+  ['Wir sprechen miteinander', 'Sie erfahren, wo Sie stehen, was Sie tun können und was jeder Weg kostet.'],
+  ['Wir bleiben erreichbar', 'Ist jemand im Urlaub oder bei Gericht, vertreten wir uns gegenseitig. Alle arbeiten mit derselben Akte.']
+];
+export const COSTS = [
+  ['Erste Einschätzung', 'Eine Erstberatung kostet Verbraucher höchstens 190 Euro plus Umsatzsteuer. So steht es in § 34 RVG.'],
+  ['Schreiben und Verhandeln', 'Nach dem Rechtsanwaltsvergütungsgesetz oder zu einem Honorar, das wir vorher schriftlich vereinbaren.'],
+  ['Vor Gericht', 'Die Kosten richten sich nach dem Streitwert. Wir rechnen Ihnen vor der Klage beide Fälle aus: gewonnen und verloren.'],
+  ['Rechtsschutz', 'Viele Verträge decken Mietrecht nur als Zusatz ab. Wir fragen bei Ihrer Versicherung an, ob sie zahlt.']
+];
+export const FAQ = [
+  ['Vertreten Sie Mieter oder Vermieter?', 'Beide, aber nie beide im selben Streit. Bevor wir Ihre Unterlagen lesen, prüfen wir, ob wir die Gegenseite schon vertreten.'],
+  ['Wer bearbeitet meinen Fall?', 'Jemand aus unserem Team, der für den passenden Bereich zuständig ist: Wohnraummiete, Wohnungseigentum oder Gewerbemiete. Wer das ist, erfahren Sie beim ersten Gespräch. Bei Urlaub oder Terminen vertreten wir uns gegenseitig.'],
+  ['Muss ich einer Mieterhöhung zustimmen?', 'Nicht sofort. Sie haben bis zum Ende des zweiten Kalendermonats nach Erhalt Zeit. Ist die Erhöhung berechtigt, kann der Vermieter danach auf Zustimmung klagen.'],
+  ['Darf ich die Miete einfach mindern?', 'Bei einem erheblichen Mangel ist die Miete kraft Gesetzes gemindert, wenn Sie ihn gemeldet haben. Wer zu viel einbehält, riskiert aber eine Kündigung. Lassen Sie die Höhe vorher prüfen.'],
+  ['Das Protokoll der Versammlung kam erst nach fünf Wochen. Was nun?', 'Die Klagefrist beginnt mit dem Beschluss, nicht mit dem Protokoll, und ist dann meist abgelaufen. In Ausnahmefällen ist eine Wiedereinsetzung möglich. Rufen Sie uns am selben Tag an.'],
+  ['Was soll ich zum ersten Gespräch mitbringen?', 'Den Mietvertrag mit allen Nachträgen, das letzte Schreiben samt Umschlag und eine kurze Liste, was wann passiert ist. In der Eigentümergemeinschaft außerdem Teilungserklärung und Protokoll.']
+];
+// ---- /leistungen/: [slug, title, situation, what we do, deadline, law, topic in the form]
+export const LEIST = [
+  { id: 'fuer-mieter', role: 'mieter', t: 'Mieter', p: 'Ihr Vermieter schreibt, fordert oder reagiert nicht. Wir sagen Ihnen, was Sie hinnehmen müssen und was nicht.', img: 'mieter', alt: 'Zwei Personen lesen am Küchentisch gemeinsam einen Brief', list: [
+    ['kuendigung-eigenbedarf', 'Kündigung und Eigenbedarf', 'Der Vermieter will die Wohnung zurück. Ob die Kündigung trägt, entscheidet sich an den Gründen, die im Schreiben stehen.', ['Form, Unterschrift und Kündigungsfrist prüfen', 'Den Eigenbedarf hinterfragen und Belege verlangen', 'Widerspruch wegen Härte schreiben und eine Räumungsklage abwehren'], 'Widerspruch spätestens zwei Monate vor dem Mietende', '§§ 574, 574b BGB', 'Kündigung und Eigenbedarf'],
+    ['mieterhoehung-pruefen', 'Mieterhöhung', 'Eine Erhöhung gilt erst, wenn Sie zustimmen oder ein Gericht Ihre Zustimmung ersetzt. Bis dahin haben Sie Zeit zum Prüfen.', ['Vergleichsmiete, Wartezeit und Kappungsgrenze nachrechnen', 'Begründung und Mietspiegel abgleichen', 'Ganz, teilweise oder gar nicht zustimmen: Wir schreiben die Antwort'], 'Antwort bis zum Ende des übernächsten Monats', '§§ 558, 558b BGB', 'Mieterhöhung'],
+    ['maengel-minderung', 'Mängel und Minderung', 'Schimmel, kalte Heizung, Lärm von der Baustelle: Die Miete kann gemindert sein. Wie weit, ist fast immer der Streitpunkt.', ['Den Mangel so anzeigen, dass Sie es später beweisen können', 'Eine Höhe wählen, die keine Kündigung riskiert', 'Die Reparatur durchsetzen, notfalls vor Gericht'], 'Mangel sofort melden', '§§ 536, 536c BGB', 'Mängel und Minderung'],
+    ['betriebskosten-kaution', 'Betriebskosten und Kaution', 'Die Nachzahlung ist hoch, oder die Kaution kommt nach dem Auszug nicht zurück. Beides lässt sich nachrechnen.', ['Belege einsehen und Verteilerschlüssel prüfen', 'Einwendungen fristgerecht erheben', 'Kaution und Zinsen zurückfordern'], 'Einwendungen innerhalb von zwölf Monaten nach Erhalt', '§§ 551, 556 BGB', 'Betriebskosten und Kaution']] },
+  { id: 'fuer-vermieter', role: 'vermieter', t: 'Vermieter', p: 'Im Mietrecht scheitern gute Gründe oft an der Form. Wir sorgen dafür, dass Ihr Schreiben beim ersten Mal hält.', img: 'vermieter', alt: 'Zwei Personen gehen mit einem Protokoll durch eine leere Wohnung', list: [
+    ['kuendigung-raeumung', 'Kündigung und Räumung', 'Sie brauchen ein berechtigtes Interesse, und es muss im Schreiben stehen. Was dort fehlt, lässt sich später kaum nachholen.', ['Gründe sammeln und die Kündigung formulieren', 'Auf das Widerspruchsrecht hinweisen und den Zugang sichern', 'Räumungsklage führen, wenn niemand auszieht'], 'Drei, sechs oder neun Monate, je nach Mietdauer', '§§ 573, 573c BGB', 'Kündigung und Räumung'],
+    ['mieterhoehung-durchsetzen', 'Mieterhöhung', 'Stimmt der Zeitpunkt, die Begründung oder die Grenze nicht, beginnt alles von vorn. Vorher prüfen ist günstiger.', ['Spielraum und frühesten Zeitpunkt berechnen', 'Das Erhöhungsverlangen begründen', 'Auf Zustimmung klagen, wenn der Mieter ablehnt oder schweigt'], 'Klage innerhalb von drei Monaten nach der Überlegungszeit', '§§ 558, 558b BGB', 'Mieterhöhung'],
+    ['zahlungsrueckstand', 'Zahlungsrückstand', 'Die Miete bleibt aus. Jetzt zählt die Reihenfolge, denn wer zu früh oder falsch kündigt, verliert Zeit.', ['Rückstand Monat für Monat aufstellen', 'Fristlos und vorsorglich ordentlich kündigen', 'Miete einklagen und den Titel vollstrecken'], 'Fristlos möglich, spätestens ab zwei offenen Monatsmieten. Zahlt der Mieter alles nach, kann die Kündigung entfallen', '§§ 543, 569 BGB', 'Zahlungsrückstand'],
+    ['abrechnung-rueckgabe', 'Abrechnung und Rückgabe', 'Betriebskosten, Kaution, Schäden: Zum Ende eines Mietverhältnisses laufen mehrere Fristen gleichzeitig.', ['Betriebskostenabrechnung prüfen, bevor sie rausgeht', 'Schäden dokumentieren und beziffern', 'Mit der Kaution abrechnen'], 'Schäden: sechs Monate nach der Rückgabe. Abrechnung: zwölf Monate', '§§ 548, 556 BGB', 'Noch unklar']] },
+  { id: 'fuer-eigentuemer', role: 'eigentuemer', t: 'Eigentümer', p: 'In der Gemeinschaft entscheidet die Mehrheit. Aber nicht alles, was sie beschließt, hält einer Prüfung stand.', img: 'eigentuemer', alt: 'Mehrere Wohnungseigentümer sitzen in einem Gemeinschaftsraum bei einer Versammlung', list: [
+    ['beschluss-anfechten', 'Beschlüsse anfechten', 'Auch ein fehlerhafter Beschluss gilt meist, solange ihn kein Gericht aufhebt. Deshalb muss es schnell gehen.', ['Wortlaut, Einladung und Mehrheit prüfen', 'Ehrlich einschätzen, ob sich die Klage lohnt', 'Die Klage fristgerecht erheben und begründen'], 'Klage innerhalb eines Monats nach dem Beschluss', '§§ 44, 45 WEG', 'Beschlüsse anfechten'],
+    ['jahresabrechnung', 'Jahresabrechnung und Sonderumlage', 'Beschlossen wird, was Sie nachzahlen müssen. Ob die Zahlen dahinter stimmen, zeigen die Unterlagen der Verwaltung.', ['Einsicht in die Verwaltungsunterlagen verlangen', 'Verteilerschlüssel und Rücklage nachrechnen', 'Beschluss über Nachschüsse oder Umlage prüfen'], 'Auch hier: ein Monat ab dem Beschluss', '§§ 18, 28, 45 WEG', 'Jahresabrechnung und Sonderumlage'],
+    ['bauliche-veraenderungen', 'Bauliche Veränderungen', 'Wallbox, Einbruchschutz, barrierefreier Umbau oder Balkonkraftwerk: Darauf haben Sie grundsätzlich einen Anspruch. Über das Wie entscheidet die Gemeinschaft.', ['Den Antrag für die Versammlung formulieren', 'Klären, wer zustimmen muss und wer bezahlt', 'Ablehnung oder unzumutbare Auflagen angreifen'], 'Erst beschließen lassen, dann bauen', '§§ 20, 21 WEG', 'Bauliche Veränderungen'],
+    ['gemeinschaft-verwaltung', 'Gemeinschaft und Verwaltung', 'Wir beraten auch Gemeinschaften, Beiräte und Verwaltungen, am liebsten bevor abgestimmt wird.', ['Beschlussanträge vorbereiten', 'Einladung und Tagesordnung prüfen', 'Hausgeld einfordern und einklagen'], 'Einladung mindestens drei Wochen vorher', '§ 24 WEG', 'Gemeinschaft und Verwaltung']] },
+  { id: 'gewerbemiete', role: '', t: 'Gewerbe', p: 'Bei Läden, Praxen und Büros schützt das Gesetz weniger als bei Wohnungen. Fast alles hängt am Vertrag.', img: 'laden', alt: 'Zwei Personen stehen an der Theke eines leeren Ladens und schauen auf einen Grundriss', list: [
+    ['mietvertrag', 'Mietvertrag prüfen', 'Laufzeit, Ausbau, Konkurrenz, Nebenkosten: Was heute eine Randnotiz ist, kostet in fünf Jahren viel Geld.', ['Entwurf lesen und Risiken benennen', 'Klauseln verhandeln', 'Nachträge so fassen, dass die Laufzeit sicher bleibt'], 'Über ein Jahr Laufzeit: Textform, sonst gilt der Vertrag auf unbestimmte Zeit', '§§ 550, 578 BGB', 'Verträge und Gewerbemiete'],
+    ['verlaengern-beenden', 'Verlängern oder beenden', 'Optionen verfallen, wenn man sie übersieht. Und ohne feste Laufzeit gelten andere Kündigungsfristen als bei Wohnungen.', ['Laufzeit und Optionen klären', 'Kündigung oder Verlängerung erklären', 'Rückgabe und Rückbau regeln'], 'Ohne feste Laufzeit: bis zum dritten Werktag eines Quartals zum Ende des nächsten', '§ 580a BGB', 'Verträge und Gewerbemiete'],
+    ['laufender-vertrag', 'Streit im laufenden Vertrag', 'Die Heizung fällt aus, die Umlage steigt, das Schaufenster ist eingerüstet. Wer was trägt, steht oft im Kleingedruckten.', ['Pflichten aus dem Vertrag herausarbeiten', 'Minderung und Nebenkosten prüfen', 'Eine Lösung verhandeln, die den Betrieb am Laufen hält'], 'Mängel sofort melden, auch im Gewerbe', '§ 536c BGB', 'Verträge und Gewerbemiete']] }
+];
+// ---- /kanzlei/
+export const WAYS = [
+  ['Wir lesen erst und reden dann.', 'Vertrag, Nachträge, letztes Schreiben. Vorher geben wir keine Einschätzung ab, die später nicht hält.'],
+  ['Wir sagen auch, wenn es sich nicht lohnt.', 'Manchmal ist ein Brief besser als eine Klage. Und manchmal ist gar nichts zu tun die beste Lösung.'],
+  ['Wir schreiben so, dass Sie es verstehen.', 'Sie bekommen jedes Schreiben, bevor es rausgeht. Mit einem Satz dazu, was es bewirken soll.'],
+  ['Wir nennen die Kosten, bevor sie entstehen.', 'Auch die der Gegenseite, falls das Verfahren verloren geht.'],
+  ['Wir versprechen kein Ergebnis.', 'Aber eine klare Einschätzung, wie Ihre Chancen stehen und woran es hängt.']
+];
+export const DESK = [
+  ['Wohnraummiete', 'home', 'Kündigung, Mieterhöhung, Mängel, Betriebskosten: alles, was zwischen Einzug und Auszug Streit macht.'],
+  ['Wohnungseigentum', 'house', 'Beschlüsse, Abrechnungen, Umbauten. Am liebsten lesen wir die Tagesordnung, bevor die Versammlung stattfindet.'],
+  ['Gewerbemiete', 'shop', 'Verträge für Läden, Praxen und Büros. Hier lesen wir vor allem das, was nicht im Vertrag steht, aber hineingehört.']
+];
